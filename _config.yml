@@ -1,0 +1,8 @@
+title: njchu's blog.
+url: "http://njchu.github.io"
+author: njchu
+
+
+collections:
+  projects:
+    output: true

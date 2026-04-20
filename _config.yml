@@ -2,7 +2,11 @@ title: njchu's blog.
 url: "http://njchu.github.io"
 author: njchu
 
+plugins:
+  - jekyll-feed
 
 collections:
   projects:
     output: true
+
+
